@@ -1,4 +1,4 @@
-# \# WordPress
+#  WordPress
 
 # 
 
@@ -6,29 +6,29 @@
 
 # 
 
-# \## Acessos
+#  Acessos
 
 # 
 
-# \- \*\*WordPress:\*\* http://localhost
+## WordPress: http://localhost
 
-# \- \*\*Administração:\*\* http://localhost/wp-admin/
+## Administração: http://localhost/wp-admin/
 
-# \- \*\*phpMyAdmin:\*\* http://localhost:8081/
-
-# 
-
-# \## Credenciais WordPress
+## phpMyAdmin: http://localhost:8081/
 
 # 
 
-# \- \*\*Utilizador:\*\* \[O teu utilizador]
-
-# \- \*\*Password:\*\* \[A tua password]
+# Credenciais WordPress
 
 # 
 
-# \## Iniciar o projeto
+## Utilizador: nlpasisct
+
+## Password: n86(i6Ejn5)JbLEgMw
+
+# 
+
+# Iniciar o projeto
 
 # 
 
